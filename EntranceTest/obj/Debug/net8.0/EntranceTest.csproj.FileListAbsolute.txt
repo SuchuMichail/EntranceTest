@@ -1,0 +1,14 @@
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\bin\Debug\net8.0\EntranceTest.exe
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\bin\Debug\net8.0\EntranceTest.deps.json
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\bin\Debug\net8.0\EntranceTest.runtimeconfig.json
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\bin\Debug\net8.0\EntranceTest.dll
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\bin\Debug\net8.0\EntranceTest.pdb
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.AssemblyInfoInputs.cache
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.AssemblyInfo.cs
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.csproj.CoreCompileInputs.cache
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.dll
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\refint\EntranceTest.dll
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.pdb
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\EntranceTest.genruntimeconfig.cache
+C:\Users\micha\Desktop\Mike\work\CSharp\EntranceTest\EntranceTest\obj\Debug\net8.0\ref\EntranceTest.dll
